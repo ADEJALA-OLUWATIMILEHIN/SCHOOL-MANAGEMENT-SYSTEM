@@ -22,10 +22,12 @@ function getData(): Subject[] {
   // Fetch data from your API here.
   return [
     {
-      id: "728ed52f",
-      amount: 100,
-      status: "pending",
-      email: "m@example.com",
+      id: 7,
+        name: "Mathematics",
+        code: "MATH101",
+        description: "An introduction to mathematical concepts and techniques.",
+        department: "Science",
+        createdAt: "2024-06-01T10:00:00Z",
     },
     // ...
   ]

@@ -9,16 +9,20 @@ type Subject = {
 
 export const subjects: Subject[] = [
   {
-    id: "728ed52f",
-    amount: 100,
-    status: "pending",
-    email: "m@example.com",
+    id: 7,
+    name: "Mathematics",
+    code: "MATH101",
+    description: "An introduction to mathematical concepts and techniques.",
+    department: "Science",
+    createdAt: "2024-06-01T10:00:00Z",
   },
   {
-    id: "489e1d42",
-    amount: 125,
-    status: "processing",
-    email: "example@gmail.com",
+    id: 8,
+    name: "Physics",
+    code: "PHYS101",
+    description: "An introduction to physical principles and laws.",
+    department: "Science",
+    createdAt: "2024-06-01T10:00:00Z",
   },
   // ...
 ]
